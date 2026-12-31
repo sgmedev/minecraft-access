@@ -3,3 +3,5 @@ bundles:
 files:
   - source: /src/main/resources/assets/minecraft_access/lang/en_us.json
     translation: /src/main/resources/assets/minecraft_access/lang/%locale_with_underscore%.json
+  - source: /docs/content/**/*.md
+    translation: /docs/i18n/%locale%/**/%original_file_name%
