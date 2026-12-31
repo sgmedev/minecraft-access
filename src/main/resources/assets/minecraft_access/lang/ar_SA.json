@@ -1,7 +1,7 @@
 {
-    "access_menu_function.minecraft_access.biome": "Current Biome",
+    "access_menu_function.minecraft_access.biome": "البايوم الحالي",
     "access_menu_function.minecraft_access.config": "Open Config Menu",
-    "access_menu_function.minecraft_access.find_lava": "Find Closest Lava Source",
+    "access_menu_function.minecraft_access.find_lava": "اوجد اقرب مصدر حمم بركانية",
     "access_menu_function.minecraft_access.find_water": "Find Closest Water Source",
     "access_menu_function.minecraft_access.light_level": "Light Level",
     "access_menu_function.minecraft_access.narrate_target": "Block and Fluid target information",
